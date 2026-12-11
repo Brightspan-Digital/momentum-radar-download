@@ -1,4 +1,4 @@
-# Installing Momentum Radar 1.0.0
+# Installing Momentum Radar 1.0.1
 
 About 5 minutes. No administrator rights, and nothing else to install: no Python, Git or other tools.
 
@@ -9,9 +9,9 @@ About 5 minutes. No administrator rights, and nothing else to install: no Python
 
 ## 1. Download
 
-Download `MomentumRadar-1.0.0-Setup.exe` (41.4 MB) with **Download for Windows** on
+Download `MomentumRadar-1.0.1-Setup.exe` (41.4 MB) with **Download for Windows** on
 [executioncockpit.pages.dev/radar](https://executioncockpit.pages.dev/radar), or from the
-[release page](https://github.com/Brightspan-Digital/momentum-radar-download/releases/tag/v1.0.0). Do not run copies
+[release page](https://github.com/Brightspan-Digital/momentum-radar-download/releases/tag/v1.0.1). Do not run copies
 from anywhere else.
 
 ## 2. Check the download (recommended)
@@ -19,13 +19,13 @@ from anywhere else.
 Open PowerShell (Start menu → type *PowerShell*) and run:
 
 ```powershell
-Get-FileHash "$env:USERPROFILE\Downloads\MomentumRadar-1.0.0-Setup.exe"
+Get-FileHash "$env:USERPROFILE\Downloads\MomentumRadar-1.0.1-Setup.exe"
 ```
 
 The `Hash` value must be exactly:
 
 ```
-B935A81AE706A7C4DABBBBC74D5310F8DB6A53697AEF29ABBB569AC6B2A803FC
+F232358942DBDB090416190E684AD6DB5D0B2119CA6293DA6EEE0D6F3C2722C9
 ```
 
 (PowerShell shows it in capitals; the website and `SHA256SUMS.txt` show the same value in lower case.) If it differs,

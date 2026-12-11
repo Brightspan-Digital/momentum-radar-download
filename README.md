@@ -7,11 +7,11 @@ and IB Gateway on Windows.
 
 ## Download
 
-### [Download Momentum Radar 1.0.0 for Windows (41.4 MB)](https://github.com/Brightspan-Digital/momentum-radar-download/releases/download/v1.0.0/MomentumRadar-1.0.0-Setup.exe)
+### [Download Momentum Radar 1.0.1 for Windows (41.4 MB)](https://github.com/Brightspan-Digital/momentum-radar-download/releases/download/v1.0.1/MomentumRadar-1.0.1-Setup.exe)
 
-* File: `MomentumRadar-1.0.0-Setup.exe`, 41,366,744 bytes
-* SHA-256: `b935a81ae706a7c4dabbbbc74d5310f8db6a53697aef29abbb569ac6b2a803fc` ([how to check it](docs/INSTALL.md#2-check-the-download-recommended))
-* Release notes, checksum file and User Guide: [release page](https://github.com/Brightspan-Digital/momentum-radar-download/releases/tag/v1.0.0)
+* File: `MomentumRadar-1.0.1-Setup.exe`, 41,371,067 bytes
+* SHA-256: `f232358942dbdb090416190e684ad6db5d0b2119ca6293da6eee0d6f3c2722c9` ([how to check it](docs/INSTALL.md#2-check-the-download-recommended))
+* Release notes, checksum file and User Guide: [release page](https://github.com/Brightspan-Digital/momentum-radar-download/releases/tag/v1.0.1)
 
 Windows 10 or 11 (64-bit) · no administrator rights · no Python or other tools needed · works with your own
 Interactive Brokers account through TWS or IB Gateway on the same computer.
@@ -60,7 +60,7 @@ It is a scanner, not advice: its signals can be wrong or late, and trading invol
   [Privacy Notice](https://executioncockpit.pages.dev/privacy) ·
   [Risk Disclosure](https://executioncockpit.pages.dev/risk)
 * User Guide: installed with the program (Start menu → Momentum Radar → User Guide), and on the
-  [release page](https://github.com/Brightspan-Digital/momentum-radar-download/releases/tag/v1.0.0) as an HTML file.
+  [release page](https://github.com/Brightspan-Digital/momentum-radar-download/releases/tag/v1.0.1) as an HTML file.
 
 ## About this repository
 
